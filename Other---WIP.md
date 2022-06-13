@@ -26,9 +26,11 @@ The profiles implementation offers several benefits to the uer:
 </details>
 
 
-* Refresh roms if adding new
-* How to add to favourites
+***
+
+
 * Using onion launcher
+
 * Link to shortcut keys (on main page) or make them more obvious
 
 * Apps – explanation and purpose of each ???

@@ -26,12 +26,3 @@ The profiles implementation offers several benefits to the uer:
 </details>
 
 
-***
-
-
-* Using onion launcher
-
-* Link to shortcut keys (on main page) or make them more obvious
-
-* Apps – explanation and purpose of each ???
-

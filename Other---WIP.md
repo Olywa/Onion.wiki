@@ -13,6 +13,9 @@ You can copy game save files from another device or emulator for use in OnionOS.
 
 **[corename]** = the name of the core for the particular emulator or system 'core', the save file(s) relates to
 
+
+***
+
 **Profiles and the 'Saves' Folder**
 
 The profiles implementation offers several benefits to the uer:

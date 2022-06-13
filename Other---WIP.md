@@ -24,3 +24,12 @@ The profiles implementation offers several benefits to the uer:
 * The recommended OnionOS Upgrade path leaves the root 'Saves' folder in place which means that Retroarch can be upgraded without touching any of the files mentioned or overwriting any personal RA configurations (keymapping/filters/emulation tweaks) when performing an upgrade.
 
 </details>
+
+
+* Refresh roms if adding new
+* How to add to favourites
+* Using onion launcher
+* Link to shortcut keys (on main page) or make them more obvious
+
+* Apps – explanation and purpose of each ???
+

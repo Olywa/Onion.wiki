@@ -1,6 +1,6 @@
 ## Save Files and Profiles
 
-**Adding Saves**
+**Adding Your Saves**
 
 You can copy game save files from another device or emulator for use in OnionOS. 
 * Save files should be in .srm format, named identically to the rom and are case sensitive. Note that ‘.sav’ files can be renamed to ‘.srm’, other formats may require a conversion tool. 

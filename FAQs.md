@@ -57,7 +57,7 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 <details>
 <summary><i>See answer</i></summary><br/>
 
-From the ‘Consoles’ menu, highlight the system and hold the <kbd>MENU</kbd> button and choose 'Refresh All Roms' and press <kbd>A</kbd>. 
+From the ‘Consoles’ menu, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>.
 
 </details>
 
@@ -67,10 +67,7 @@ From the ‘Consoles’ menu, highlight the system and hold the <kbd>MENU</kbd> 
 <details>
 <summary><i>See answer</i></summary><br/>
 
-Any time you add more roms you will need to refresh your roms. From the ‘Consoles’ menu, highlight the system and hold the <kbd>MENU</kbd> button and choose 'Refresh All Roms' and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports) 
-
-> Notes:
-> The function of the <kbd>MENU</kbd> is configurable in the tweaks app. If you have mad changes there you may need to only tap the button to evoke the 'Refresh All Roms' window.
+Any time you add more roms you will need to refresh your roms. From the ‘Consoles’ menu, highlight the system and press the <kbd>SELECT</kbd> button to evoke the 'Refresh All Roms' option and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports). Rom folders for each system must be named in capitals and they will differ from those on the stock Miyoo Mini SD Card. 
 
 </details>
 
@@ -88,7 +85,7 @@ If you experience slower (or faster) gameplay than usual for some games followin
 
 ---
 
-### I am stuck in a black screen boot-loop how can I get back into Onion??
+### I am stuck in a black screen boot-loop how can I get back into Onion?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -109,7 +106,7 @@ If this still does not work for you, you can disable the next auto-resume by ins
 You can copy game save files from another device or emulator for use in OnionOS. 
 * Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
 * To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves/CurrentProfile/saves/[CORENAME]`
-* If you have already launched the game prior to adding your saves then you will also need to go to the `Saves/CurrentProfile/states/[CORENAME]` folder ...and delete any savestates here for the same game(s) in order for your newly added game saves to be recognised.
+* If you have already launched the game prior to adding your saves then you will also need to go to the `Saves/CurrentProfile/states/[CORENAME]` folder ...and delete any Save States here for the same game(s) in order for your newly added game saves to be recognised.
 
 `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to
 

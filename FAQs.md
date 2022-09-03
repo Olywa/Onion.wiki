@@ -173,7 +173,7 @@ Your first task is to find cheat files for your games (usually provided in `.cht
 
 ---
 
-### Why are my changes to RetroArch settings not saved??
+### Why are my changes to RetroArch settings not saved?
 <details>
 <summary><i>See answer</i></summary><br/>
 

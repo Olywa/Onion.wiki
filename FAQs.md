@@ -2,7 +2,7 @@
 
 ---
 
-### How do I add boxart or screenshot images for my games?
+### How can I add box art or screenshot images for my games?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -13,13 +13,7 @@ The Imgs folder name is case sensitive (must have a capital 'I'). Examples would
 `/Roms/SFC/Imgs`  
 `/Roms/GB/Imgs`  
 
-</details>
-
----
-
-### How can I automatically scrape images?   
-<details>
-<summary><i>See answer</i></summary><br/>
+You can scrape your box art or screenshots automatically by following the below process:
 
 - Use https://www.skraper.net/   
 -  Log in & select "Recalbox"   
@@ -59,7 +53,17 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 
 ---
 
-### I have added new games to my SD card, why do they are not showing up?
+### I just installed Onion but some system's games no longer launch?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+From the ‘Consoles’ menu, highlight the system and hold the <kbd>MENU</kbd> button and choose 'Refresh All Roms' and press <kbd>A</kbd>. 
+
+</details>
+
+---
+
+### I have added new games to my SD card, why are they not showing up?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -68,6 +72,17 @@ Any time you add more roms you will need to refresh your roms. From the ‘Conso
 > Notes:
 > The function of the <kbd>MENU</kbd> is configurable in the tweaks app. If you have mad changes there you may need to only tap the button to evoke the 'Refresh All Roms' window.
 
+</details>
+
+---
+
+### I have upgraded to a newer version of Onion and some games are running more slowly or too fast? 
+<details>
+<summary><i>See answer</i></summary><br/>
+
+If you experience slower (or faster) gameplay than usual for some games following an Onion upgrade, we recommend that you create an in-game Save and then delete your Save States. Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
+
+> Please see other solutions here within this FAQ with regards to managing Save States and Saves.
 
 </details>
 
@@ -82,6 +97,80 @@ If you launched a rom or a file that is incompatible with the core, it can lead 
 You can hold down <kbd>POWER</kbd> for 10+ seconds to break you out of this behaviour and return you to MainUI
 
 If this still does not work for you, you can disable the next auto-resume by inserting your SD card into your PC and delete the file `cmd_to_run.sh` inside the `/.tmp_update` folder
+
+</details>
+
+---
+
+### How do I add my game Saves?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+You can copy game save files from another device or emulator for use in OnionOS. 
+* Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
+* To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves/CurrentProfile/saves/[CORENAME]`
+* If you have already launched the game prior to adding your saves then you will also need to go to the `Saves/CurrentProfile/states/[CORENAME]` folder ...and delete any savestates here for the same game(s) in order for your newly added game saves to be recognised.
+
+`[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to
+
+</details>
+
+---
+
+### How can I delete Save States?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
+
+> Notes:
+> `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save state file(s) relates to
+
+</details>
+
+---
+
+### How can I disable auto Save States?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+
+Then press <kbd>B</kbd> to go back one level. Go to `Setting > Saving > Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+
+</details>
+
+---
+
+### Why does my Save State slot number get so high? Does it take up a lot of space on my SD?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+Onion enables a feature that retains your old save states.   
+So in case of manipulation error, file corruption or simply because you want to go earlier in the game than you thought, it is possible to go back in time to select another save state.   
+It will not take much space in your SD. Even if your save slot number is high, RetroArch will never save more than 20 files.
+
+</details>
+
+---
+
+### How do I add game Cheats?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+(Credit: Erazemk)
+
+This guide will teach you how to add cheats for your RetroArch emulators.
+
+Your first task is to find cheat files for your games (usually provided in `.cht` format). You can find them fairly easily online, but the recommended source is [LibRetro database](https://github.com/libretro/libretro-database), which has up-to-date cheats for most LibRetro supported emulators.
+
+1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
+1. Extract it and go into the `cht` directory (you will see cheats sorted by console),
+1. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
+1. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
+1. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
+1. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
+1. Select one of them, then toggle the `Enabled` switch to enable it.
 
 </details>
 
@@ -117,68 +206,6 @@ To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go 
 > Notes:
 > `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
 > For more information regarding core overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
-
-</details>
-
----
-
-### How can I delete Save States?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
-
-> Notes:
-> `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save state file(s) relates to
-
-</details>
-
----
-
-### How can I disable auto Save States?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
-
-Then press <kbd>B</kbd> to go back one level. Go to `Setting > Saving > Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
-
-</details>
-
----
-
-### How do I add my saves?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-You can copy game save files from another device or emulator for use in OnionOS. 
-* Save files should be in `.srm` format, named identically to the rom and are case sensitive. Note that `.sav` files can be renamed to `.srm`, other formats may require a conversion tool. 
-* To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves/CurrentProfile/saves/[CORENAME]`
-* If you have already launched the game prior to adding your saves then you will also need to go to the `Saves/CurrentProfile/states/[CORENAME]` folder ...and delete any savestates here for the same game(s) in order for your newly added game saves to be recognised.
-
-`[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to
-
-</details>
-
----
-
-### How do I add game cheats?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-(Credit: Erazemk)
-
-This guide will teach you how to add cheats for your RetroArch emulators.
-
-Your first task is to find cheat files for your games (usually provided in `.cht` format). You can find them fairly easily online, but the recommended source is [LibRetro database](https://github.com/libretro/libretro-database), which has up-to-date cheats for most LibRetro supported emulators.
-
-1. Download the [whole repository as a ZIP file](https://github.com/libretro/libretro-database/archive/refs/heads/master.zip) (Code -> Download ZIP),
-1. Extract it and go into the `cht` directory (you will see cheats sorted by console),
-1. Copy directories for consoles you want to your Miyoo Mini's SD card, into the `RetroArch/.retroarch/cheats` directory (you might have to enable showing hidden directories if you can't see the `.retroarch` directory),
-1. Inside the `.retroarch` directory there will be a `retroarch.cfg` file, which you need to open in a text editor. Find the line with the option `quick_menu_show_cheats` and set it to `"true"` (so the whole line should be `quick_menu_show_cheats = "true"`),
-1. Eject your SD card from your computer and plug it into the Miyoo Mini, then open up your favourite game (for which you have downloaded cheats),
-1. Enter the RetroArch menu (press `Menu`, hold it, then press `Select`) and find the `Cheats -> Load Cheat File (Replace)` option. There you can find the cheat file in one of the directories. After choosing it you will be returned back to the cheats menu, but now you should see a number of cheats at the bottom (e.g. `Cheat #0`),
-1. Select one of them, then toggle the `Enabled` switch to enable it.
 
 </details>
 
@@ -244,16 +271,6 @@ Visit the [onionos-console-renamer github](https://github.com/Andrea922/onionos-
 
 ---
 
-### I just installed Onion but some system's games seems to not launch?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-Press <kbd>MENU</kbd> in the Consoles list and choose `Refresh roms` to force refresh your rom paths.
-
-</details>
-
----
-
 ### I just downloaded an app or a standalone emulator and the sound seems broken?
 <details>
 <summary><i>See answer</i></summary><br/>
@@ -264,16 +281,6 @@ To cope with this, just rename the `launch.sh` file in your app folder to `launc
 
 </details>
 
----
 
-### Why does my save state slot number get so high? Does it take up a lot of space on my SD?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-Onion enables a feature that retains your old save states.   
-So in case of manipulation error, file corruption or simply because you want to go earlier in the game than you thought, it is possible to go back in time to select another save state.   
-It will not take much space in your SD. Even if your save slot number is high, RetroArch will never save more than 20 files.
-
-</details>
 
 

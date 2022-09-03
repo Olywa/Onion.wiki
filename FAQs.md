@@ -48,11 +48,12 @@ This will automatically scrape images to the correct folders for Miyoo Mini.
 Onion uses a 'miyoogamelist.xml' (in the same format as the more common 'gamelist.xml').
 To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/Onion/files/9050638/miyoogamelist.20220607.pdf).
 
-> Troubleshooting: After adding the miyoogamelist.xml to your rom folder you will need to refresh your roms (as above) to parse it. 
+> Troubleshooting: 
+> After adding the miyoogamelist.xml to your rom folder you will need to refresh your roms (as above) to parse it. 
 > If the list is still not being used, ensure that the extlist in the Emu/<systemname>/config.json is populated with the appropriate rom extensions for your games (i.e. "extlist":"zip|ZIP")
 
-> Important: The guide includes a 'clean up' script for use with [xmlstarlet](http://xmlstar.sourceforge.net/) but an issue with viewing PDF files in a browser means the script does not copy well. Either open the PDF in a reader application (i.e. Adobe Acrobat) or use
-> [this batch file](https://github.com/OnionUI/Onion/files/9050636/gamelist.xml-to-miyoogamelist.xml-Clean-Up-Script.zip) to run the script
+> Important: 
+> The guide includes a 'clean up' script for use with [xmlstarlet](http://xmlstar.sourceforge.net/) but an issue with viewing PDF files in a browser means the script does not copy well. Either open the PDF in a reader application (i.e. Adobe Acrobat) or use [this batch file](https://github.com/OnionUI/Onion/files/9050636/gamelist.xml-to-miyoogamelist.xml-Clean-Up-Script.zip) to run the script
 
 </details>
 

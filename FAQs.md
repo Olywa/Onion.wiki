@@ -41,7 +41,7 @@ This will automatically scrape images to the correct folders for Miyoo Mini.
 
 ---
 
-### How can I use a `gamelist.xml`?
+### How can I use a `miyoogamelist.xml` to customise game names?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -62,12 +62,10 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 <details>
 <summary><i>See answer</i></summary><br/>
 
-Any time you add more roms you will need to refresh your roms. From the ‘Consoles’ menu, highlight the system and hold the <kbd>MENU</kbd> button and choose 'Refresh All Roms' and press <kbd>A</kbd>.
+Any time you add more roms you will need to refresh your roms. From the ‘Consoles’ menu, highlight the system and hold the <kbd>MENU</kbd> button and choose 'Refresh All Roms' and press <kbd>A</kbd>. If your newly added games are still not appearing, ensure that you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports) 
 
-Ensure you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports) 
-
-Notes:
-The function of the <kbd>MENU</kbd> is configurable in the tweaks app. If you have mad changes there you may need to only tap the button to evoke the 'Refresh All Roms' window.
+> Notes:
+> The function of the <kbd>MENU</kbd> is configurable in the tweaks app. If you have mad changes there you may need to only tap the button to evoke the 'Refresh All Roms' window.
 
 
 </details>

@@ -2,79 +2,25 @@
 
 ---
 
-### I have added new games to my SD card but they are not shown in the MainUI game list?
+### How do I add boxart or screenshot images for my games?
 <details>
 <summary><i>See answer</i></summary><br/>
 
-You will need to refresh your roms. From the ‘Consoles’ menu, highlight the system and hold the `Menu` button and choose 'Refresh All Roms'.
+The file format is PNG with a max size of 250x360. The images need to be placed into the `/ROMS/<gamesystem>/Imgs` folder. 
 
-Ensure you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports) 
-
-</details>
-
----
-
-### NEW Question?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-Text
-
-</details>
-
----
-
-### NEW Question?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-Text
-
-</details>
-
----
-
-### NEW Question?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-Text
-
-</details>
-
----
-
-### NEW Question?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-Text
-
-</details>
-
----
-
-### NEW Question?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-Text
-
-</details>
-
----
-
-
-### How do I add images for my games and what is the format?
-<details>
-<summary><i>See answer</i></summary><br/>
-
-File format is PNG max 250x360. The images need to be placed into /ROMS/Game System/Imgs folder. The Imgs folder name is case sensitive. Examples would be like the following:    
+The Imgs folder name is case sensitive (must have a capital 'I'). Examples would be like the following:    
 `/Roms/FC/Imgs`  
 `/Roms/SFC/Imgs`  
 `/Roms/GB/Imgs`  
 
-How to automatically scrape images for your Miyoo Mini: (Credit: Julian)   
+</details>
+
+---
+
+### How can I automatically scrape images?   
+<details>
+<summary><i>See answer</i></summary><br/>
+
 - Use https://www.skraper.net/   
 -  Log in & select "Recalbox"   
 -  Check "Include non-Recalbox rom folders"   
@@ -88,13 +34,14 @@ How to automatically scrape images for your Miyoo Mini: (Credit: Julian)
 - Under 'Gamelist Link' ensure that 'Link from node <image>' is ticked as well as 'Optimize media storage' (these are important if you wish to use the generated gamelist.xml to create a miyoogamelist.xml for use in Onion (more info on this below on this page).    
 - Now click the system you want to scrape for on the left side, or "all system", and press the play button in the bottom right corner.    
    
-This will automatically scrape images to the correct folders for Miyoo Mini.   
+This will automatically scrape images to the correct folders for Miyoo Mini.  
+(Credit: Julian) 
 
 </details>
 
 ---
 
-### How do I enable the use of a `gamelist.xml`?
+### How can I use a `gamelist.xml`?
 <details>
 <summary><i>See answer</i></summary><br/>
 
@@ -111,6 +58,96 @@ To create a miyoogamelist, review [the guide here](https://github.com/OnionUI/On
 
 ---
 
+### I have added new games to my SD card, why do they are not showing up?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+Any time you add more roms you will need to refresh your roms. From the ‘Consoles’ menu, highlight the system and hold the <kbd>MENU</kbd> button and choose 'Refresh All Roms' and press <kbd>A</kbd>.
+
+Ensure you have placed your roms in the [correct rom folders](https://github.com/OnionUI/Onion/wiki/2.-Emulators-and-Ports) 
+
+Notes:
+The function of the <kbd>MENU</kbd> is configurable in the tweaks app. If you have mad changes there you may need to only tap the button to evoke the 'Refresh All Roms' window.
+
+
+</details>
+
+---
+
+### I am stuck in a black screen boot-loop how can I get back into Onion??
+<details>
+<summary><i>See answer</i></summary><br/>
+
+If you launched a rom or a file that is incompatible with the core, it can lead to a black screen. Onions auto-resume feature can lead to you returning to this same black screen on each boot. 
+
+You can hold down <kbd>POWER</kbd> for 10+ seconds to break you out of this behaviour and return you to MainUI
+
+If this still does not work for you, you can disable the next auto-resume by inserting your SD card into your PC and delete the file `cmd_to_run.sh` inside the `/.tmp_update` folder
+
+</details>
+
+---
+
+### Why are my changes to RetroArch settings not saved??
+<details>
+<summary><i>See answer</i></summary><br/>
+
+When you make changes in retroarch you must apply these using ‘Overrides’ for them to take effect. 
+
+To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu. 
+
+Then, after making your changes, go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+
+
+> Notes:
+> `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
+> For more information regarding RetroArch inputs and controls please review the [libretro documentation here](https://docs.libretro.com/guides/input-and-controls/).
+
+</details>
+
+---
+
+### How can I remap my in-game controls?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+
+`Choose Quick Menu > Controls > Port 1 Controls`, make the control changes you desire and then press <kbd>B</kbd> to go back one level, and then go to `Manage Remap Files > Save Game Remap File` (for just this game) or `Save Core Remap File` (for everything the core plays) or `Save Content Remap File` (for everything in the same Rom folder).
+
+> Notes:
+> `Content Overrides` are recommended over `Core Overrides` since some cores serve multiple systems. 
+> For more information regarding core overrides please review the [libretro documentation here](https://docs.libretro.com/guides/overrides/).
+
+</details>
+
+---
+
+### How can I delete Save States?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+Save States are stored inside `Saves/CurrentProfile/states/[CORENAME]/`
+
+> Notes:
+> `[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save state file(s) relates to
+
+</details>
+
+---
+
+### How can I disable auto Save States?
+<details>
+<summary><i>See answer</i></summary><br/>
+
+To do this, launch the game and press <kbd>MENU</kbd> + <kbd>SELECT</kbd> to go into the RetroArch menu.
+
+Then press <kbd>B</kbd> to go back one level. Go to `Setting > Saving > Load State Automatically` (and turn it off). Press <kbd>B</kbd> twice and go to `Quick Menu > Overrides` and save either `Game Overrides` (for only that one game), `Core Overrides` (for all games played by this core) or `Content Overrides` (for all roms in the same folder as this game). 
+
+</details>
+
+---
+
 ### How do I add my saves?
 <details>
 <summary><i>See answer</i></summary><br/>
@@ -120,7 +157,7 @@ You can copy game save files from another device or emulator for use in OnionOS.
 * To add your saves to OnionOS just copy your individual save files into the correct emulator folder in: `Saves/CurrentProfile/saves/[CORENAME]`
 * If you have already launched the game prior to adding your saves then you will also need to go to the `Saves/CurrentProfile/states/[CORENAME]` folder ...and delete any savestates here for the same game(s) in order for your newly added game saves to be recognised.
 
-`[CORENAME]` = the name of the core for the particular emulator or system 'core', the save file(s) relates to
+`[CORENAME]` = the folder with name of the core for the particular emulator or system 'core', the save file(s) relates to
 
 </details>
 

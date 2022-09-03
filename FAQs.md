@@ -63,7 +63,7 @@ From the ‘Consoles’ menu, highlight the system and press the <kbd>SELECT</kb
 
 ---
 
-### I have added new games to my SD card, why are they not showing up?
+### I have added new roms to my SD card, why are the games not showing up?
 <details>
 <summary><i>See answer</i></summary><br/>
 
